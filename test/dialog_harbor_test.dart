@@ -15,7 +15,7 @@ void main() {
 
     test('package metadata is exposed', () {
       expect(DialogHarborPackage.name, 'dialog_harbor');
-      expect(DialogHarborPackage.version, '0.1.0-dev');
+      expect(DialogHarborPackage.version, '0.1.0');
     });
 
     test('dispatches events to all active listeners', () async {

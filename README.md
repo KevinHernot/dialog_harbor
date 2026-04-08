@@ -1,5 +1,9 @@
 # Dialog Harbor
 
+[![CI](https://github.com/KevinHernot/dialog_harbor/actions/workflows/ci.yml/badge.svg)](https://github.com/KevinHernot/dialog_harbor/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/tag/KevinHernot/dialog_harbor?label=release)](https://github.com/KevinHernot/dialog_harbor/releases)
+
 Reliable dialog-intent delivery for Flutter apps.
 
 `dialog_harbor` is an early open-source extraction from Hopen's client-side dialog reliability system. This first release focuses on one reusable core primitive: buffering and safely delivering dialog events when listeners attach late, apps reconnect, or critical intents need persistence hooks.

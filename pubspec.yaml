@@ -1,6 +1,6 @@
 name: dialog_harbor
 description: Reliable dialog-intent delivery primitives for Flutter apps.
-version: 0.1.0-dev
+version: 0.1.0
 homepage: https://github.com/kevinhernot/dialog_harbor
 repository: https://github.com/kevinhernot/dialog_harbor
 issue_tracker: https://github.com/kevinhernot/dialog_harbor/issues
@@ -18,4 +18,3 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-

@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem in dialog_harbor
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What broke?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Minimal steps, sample code, and app lifecycle conditions if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Flutter version, platform, dialog_harbor version, and state-management stack if relevant.
+    validations:
+      required: true
+
